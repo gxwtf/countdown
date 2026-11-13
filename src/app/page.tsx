@@ -7,7 +7,7 @@ export default function Home() {
   const router = useRouter();
 
   useEffect(() => {
-    router.push('/countdowns'); // 或 router.replace() 不保留历史记录
+    router.replace('/countdowns');
   }, []);
 
   return <div>正在重定向……</div>;
