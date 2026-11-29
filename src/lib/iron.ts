@@ -18,6 +18,7 @@ export const defaultSession: SessionData = {
 
 export const sessionOptions: SessionOptions = {
   password: process.env.SESSION_SECRET || 'complex_password_at_least_32_characters_long',
+  ttl: 60 * 60 * 24,
   cookieName: 'countdown_session',
   cookieOptions: {
     httpOnly: true,
